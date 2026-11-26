@@ -1,0 +1,1092 @@
+
+/* ===================================
+   STYLE GÉNÉRAL
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0912;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ===================================
+   MENU
+=================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #151020;
+    border-bottom: 1px solid #302344;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #a477ff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #d5cce5;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #b18aff;
+}
+
+.login-button {
+    background: #7546d8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: #9165ed;
+}
+
+/* ===================================
+   ACCUEIL
+=================================== */
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background:
+        radial-gradient(circle at center, #30204e 0%, #0b0912 70%);
+}
+
+.tag {
+    display: inline-block;
+    background: #281b40;
+    border: 1px solid #7546d8;
+    color: #c4a7ff;
+    padding: 10px 18px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #a477ff;
+}
+
+.hero p {
+    color: #c0b8ce;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #7546d8, #a477ff);
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.main-button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+}
+
+.main-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ===================================
+   STATISTIQUES
+=================================== */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px 7%;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: #171326;
+    border: 1px solid #302344;
+    border-radius: 14px;
+    padding: 25px 45px;
+    text-align: center;
+    min-width: 180px;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    color: #a477ff;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #c0b8ce;
+}
+
+/* ===================================
+   SECTIONS
+=================================== */
+
+.content-section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.content-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.content-section > p {
+    color: #c0b8ce;
+    margin-bottom: 30px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.game-card {
+    background: #171326;
+    border: 1px solid #302344;
+    border-radius: 15px;
+    padding: 25px;
+    width: 250px;
+    transition: 0.2s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: #7546d8;
+}
+
+.card-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.game-card h3 {
+    margin-bottom: 12px;
+}
+
+.game-card p {
+    color: #c0b8ce;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.game-card strong {
+    display: block;
+    color: #b18aff;
+    margin-bottom: 18px;
+}
+
+.game-card button {
+    width: 100%;
+}
+
+/* ===================================
+   FENÊTRE DES DÉFIS
+=================================== */
+
+#challenge-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#challenge-modal.active {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #171326;
+    border: 1px solid #7546d8;
+    border-radius: 18px;
+    text-align: center;
+    animation: modalAppear 0.25s ease;
+}
+
+.modal-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.modal-content h2 {
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    color: #c0b8ce;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.modal-points {
+    color: #b18aff;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.modal-close-button {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* ===================================
+   CONNEXION / INSCRIPTION
+=================================== */
+
+.auth-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.auth-modal.active {
+    display: flex;
+}
+
+.auth-box {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #171326;
+    border: 1px solid #7546d8;
+    border-radius: 18px;
+    box-shadow: 0 0 35px rgba(117, 70, 216, 0.25);
+    text-align: center;
+    animation: modalAppear 0.25s ease;
+}
+
+.auth-box h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.auth-box > p {
+    color: #bdb5d0;
+    margin-bottom: 25px;
+}
+
+.auth-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.auth-field {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.auth-field label {
+    display: block;
+    color: white;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.auth-field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #493b68;
+    border-radius: 9px;
+    background: #0e0b18;
+    color: white;
+    outline: none;
+}
+
+.auth-field input:focus {
+    border-color: #a477ff;
+}
+
+.auth-box form .main-button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.auth-switch {
+    margin-top: 22px;
+    color: #c9c0da;
+}
+
+#auth-switch-button {
+    display: block;
+    margin: 10px auto 0;
+    background: none;
+    border: none;
+    color: #b18aff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-message {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #ffb3b3;
+}
+
+/* ===================================
+   PHOTO DE PROFIL
+=================================== */
+
+.avatar-box {
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.avatar-preview-container {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+.avatar-preview {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    background: #0e0b18;
+    border: 3px solid #a477ff;
+    box-shadow: 0 0 25px rgba(164, 119, 255, 0.3);
+}
+
+.avatar-preview img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform-origin: center;
+    display: none;
+}
+
+#avatar-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    color: #a477ff;
+}
+
+.avatar-file-button {
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+#avatar-editor {
+    margin-top: 15px;
+    text-align: left;
+}
+
+#avatar-editor label {
+    display: block;
+    color: #d5cce5;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+#avatar-editor input[type="range"] {
+    width: 100%;
+    accent-color: #a477ff;
+    cursor: pointer;
+}
+
+#avatar-save {
+    width: 100%;
+    margin-top: 25px;
+}
+
+#avatar-message {
+    text-align: center;
+}
+
+/* ===================================
+   MINI-JEUX WILLouYT
+=================================== */
+
+.reflex-card {
+    text-align: center;
+    padding: 30px;
+    border: 1px solid #a477ff;
+    background: linear-gradient(145deg, #211638, #100d19);
+    box-shadow: 0 0 20px rgba(164, 119, 255, 0.12);
+    transition: 0.25s;
+}
+
+.reflex-card:hover {
+    transform: translateY(-5px);
+    border-color: #c5a5ff;
+    box-shadow: 0 0 25px rgba(164, 119, 255, 0.25);
+}
+
+.reflex-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.reflex-card h2 {
+    color: #b994ff;
+    margin-bottom: 12px;
+}
+
+.reflex-card p {
+    color: #c0b8ce;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.reflex-card .main-button {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.reflex-game {
+    margin: 40px auto 0;
+    max-width: 850px;
+    padding: 30px;
+    border: 1px solid #8d55e8;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #171124, #0d0a15);
+    box-shadow: 0 0 25px rgba(141, 85, 232, 0.15);
+}
+
+.reflex-game-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.reflex-game-header h2 {
+    color: #b994ff;
+    margin-top: 15px;
+}
+
+.reflex-game-header p {
+    color: #c0b8ce;
+    margin-top: 10px;
+}
+
+.reflex-arena {
+    min-height: 250px;
+    border-radius: 15px;
+    background: #211832;
+    border: 1px solid #49336b;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    text-align: center;
+}
+
+#reflex-status {
+    font-size: 20px;
+    font-weight: bold;
+    color: #c9aaff;
+}
+
+#reflex-button {
+    width: 100%;
+    max-width: 400px;
+    min-height: 110px;
+    border: 2px solid #a477ff;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #713bd1, #a477ff);
+    color: white;
+    font-size: 24px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#reflex-button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(164, 119, 255, 0.4);
+}
+
+#reflex-button.waiting {
+    background: #b83245;
+    border-color: #ff6478;
+}
+
+#reflex-button.go {
+    background: #19a85a;
+    border-color: #66ff9c;
+    box-shadow: 0 0 30px rgba(40, 255, 130, 0.5);
+}
+
+#reflex-message {
+    color: #d5cce5;
+    min-height: 24px;
+    line-height: 1.5;
+}
+
+.reflex-results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.reflex-results .stat-card {
+    text-align: center;
+    border: 1px solid #49336b;
+}
+
+#reflex-time,
+#reflex-best {
+    color: #b994ff;
+}
+
+/* ===================================
+   JEU DE MÉMOIRE WILLouYT
+=================================== */
+
+.memory-game {
+    margin-top: 40px;
+}
+
+#memory-status {
+    font-size: 20px;
+    font-weight: bold;
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+#memory-score {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#memory-board {
+    display: grid;
+    grid-template-columns: repeat(2, 115px);
+    gap: 15px;
+    justify-content: center;
+    margin: 25px auto;
+}
+
+.memory-button {
+    width: 115px;
+    height: 115px;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    cursor: pointer;
+    opacity: 0.75;
+    transition: 0.15s;
+}
+
+.memory-button[data-color="0"] {
+    background: #9333ea;
+}
+
+.memory-button[data-color="1"] {
+    background: #2563eb;
+}
+
+.memory-button[data-color="2"] {
+    background: #ec4899;
+}
+
+.memory-button[data-color="3"] {
+    background: #06b6d4;
+}
+
+.memory-button.active {
+    opacity: 1;
+    transform: scale(1.08);
+    filter: brightness(1.7);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.5);
+}
+
+.memory-button:disabled {
+    cursor: not-allowed;
+}
+
+#memory-start {
+    background: linear-gradient(135deg, #9333ea, #6d28d9);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+#memory-start:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+#memory-start:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#memory-message {
+    margin-top: 20px;
+    color: #c084fc;
+    font-size: 15px;
+    min-height: 24px;
+}
+
+#memory-current,
+#memory-best {
+    color: #b994ff;
+}
+
+/* ===================================
+   SURVIE AUX MÉTÉORITES WILLouYT
+=================================== */
+
+.meteor-game {
+    margin: 40px auto 0;
+    max-width: 850px;
+}
+
+.meteor-arena {
+    background: #090d1c;
+    border: 2px solid #713ce7;
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 25px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(113, 60, 231, 0.15);
+}
+
+.meteor-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.meteor-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: #17152b;
+    padding: 12px 25px;
+    border-radius: 12px;
+    min-width: 120px;
+}
+
+.meteor-info span {
+    color: #aaa0c5;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.meteor-info strong {
+    color: #bd91ff;
+    font-size: 22px;
+}
+
+#meteor-canvas {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: auto;
+    background: #080b18;
+    border: 2px solid #493078;
+    border-radius: 12px;
+    box-shadow: 0 0 25px #713ce755;
+}
+
+.meteor-controls {
+    margin-top: 20px;
+}
+
+.meteor-controls p {
+    color: #c5bdd6;
+    margin-bottom: 15px;
+}
+
+#meteor-start {
+    background: linear-gradient(135deg, #813cff, #4c21b5);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#meteor-start:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #813cff;
+}
+
+#meteor-start:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#meteor-message {
+    color: #c5a5ff;
+    margin-top: 18px;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+#meteor-leaderboard {
+    display: block;
+    margin-top: 25px;
+    padding: 20px;
+    background: #171326;
+    border: 1px solid #7546d8;
+    border-radius: 15px;
+}
+
+#meteor-leaderboard h2 {
+    color: #b994ff;
+    margin-bottom: 18px;
+}
+
+#meteor-leaderboard-list {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ===================================
+   RUNNER WILLouYT
+=================================== */
+
+.runner-game {
+    margin: 40px auto 0;
+    max-width: 900px;
+}
+
+.runner-arena {
+    background: linear-gradient(180deg, #11152e, #211638);
+    border: 2px solid #8d55e8;
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 25px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(141, 85, 232, 0.2);
+}
+
+.runner-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.runner-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: #171326;
+    border: 1px solid #49336b;
+    padding: 12px 25px;
+    border-radius: 12px;
+    min-width: 120px;
+}
+
+.runner-info span {
+    color: #aaa0c5;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.runner-info strong {
+    color: #bd91ff;
+    font-size: 24px;
+}
+
+#runner-canvas {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: auto;
+    background: #090b1c;
+    border: 2px solid #493078;
+    border-radius: 12px;
+    box-shadow: 0 0 25px #713ce755;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.runner-controls {
+    margin-top: 20px;
+}
+
+.runner-controls p {
+    color: #c5bdd6;
+    margin-bottom: 15px;
+}
+
+#runner-start {
+    background: linear-gradient(135deg, #813cff, #4c21b5);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#runner-start:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #813cff;
+}
+
+#runner-start:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#runner-message {
+    color: #c5a5ff;
+    margin-top: 18px;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+#runner-leaderboard {
+    display: block;
+    margin-top: 25px;
+    padding: 20px;
+    background: #171326;
+    border: 1px solid #7546d8;
+    border-radius: 15px;
+}
+
+#runner-leaderboard h2 {
+    color: #b994ff;
+    margin-bottom: 18px;
+}
+
+#runner-leaderboard-list {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ===================================
+   ANIMATIONS
+=================================== */
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===================================
+   PIED DE PAGE
+=================================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #151020;
+    color: #8f849f;
+    border-top: 1px solid #302344;
+}
+
+/* ===================================
+   VERSION MOBILE
+=================================== */
+
+@media (max-width: 750px) {
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .stats {
+        gap: 15px;
+    }
+
+    .stat-card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .reflex-game {
+        padding: 15px;
+    }
+
+    #reflex-button {
+        min-height: 90px;
+        font-size: 20px;
+    }
+
+    .reflex-results {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    #memory-board {
+        grid-template-columns: repeat(2, 95px);
+        gap: 12px;
+    }
+
+    .memory-button {
+        width: 95px;
+        height: 95px;
+    }
+
+    .meteor-arena,
+    .runner-arena {
+        padding: 10px;
+    }
+
+    .meteor-info div,
+    .runner-info div {
+        min-width: 0;
+        padding: 10px;
+        flex: 1;
+    }
+
+    .meteor-info strong,
+    .runner-info strong {
+        font-size: 18px;
+    }
+
+    .meteor-controls p,
+    .runner-controls p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-box {
+        padding: 25px 18px;
+    }
+
+    .avatar-preview {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+
+
+
+

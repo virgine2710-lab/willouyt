@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Vérification Google Search Console -->
+    <meta name="google-site-verification" content="7bSfy8rNhpSkLSGW-A7Pd5jcbI2oamgHrCXQkACYMkg" />
+
+    <title>WILLouYT - Portail des abonnés</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">WILLou<span>YT</span></div>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#defis">Défis</a>
+            <a href="#minijeux">Mini-jeux</a>
+            <a href="#actualites">Actualités</a>
+            <a href="#classement">Classement</a>
+            <a href="#recompenses">Récompenses</a>
+        </nav>
+
+        <button class="login-button" id="login-button">Connexion</button>
+    </header>
+
+    <main>
+
+        <section class="hero" id="accueil">
+            <div class="tag">🎉 PORTAIL OFFICIEL WILLouYT</div>
+
+            <h1>
+                BIENVENUE DANS<br>
+                LE PORTAIL <span>WILLouYT</span>
+            </h1>
+
+            <p>
+                Relève des défis, gagne des points et débloque
+                des récompenses exclusives !
+            </p>
+
+            <a href="#defis" class="main-button">Découvrir les défis →</a>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="subscriber-count">Chargement...</h2>
+                <p>Abonnés YouTube</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>0</h2>
+                <p>Défis terminés</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>∞</h2>
+                <p>Surprises à découvrir</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="defis">
+            <h2>🎯 Les défis disponibles</h2>
+            <p>Participe aux défis pour gagner des points !</p>
+            <div id="challenges-list" class="cards-container"></div>
+        </section>
+
+        <!-- MINI-JEUX WILLouYT -->
+        <section class="content-section" id="minijeux">
+
+            <h2>🎮 Mini-jeux WILLouYT</h2>
+            <p>Amuse-toi avec les mini-jeux officiels de WILLouYT !</p>
+
+            <div class="cards-container">
+
+                <div class="stat-card reflex-card">
+                    <div class="reflex-icon">⚡</div>
+                    <h2>TEST DE RÉFLEXES</h2>
+                    <p>Mesure ta vitesse et découvre à quelle vitesse tu peux réagir !</p>
+                    <a href="#jeu-reflexes" class="main-button">Jouer maintenant →</a>
+                </div>
+
+                <div class="stat-card reflex-card">
+                    <div class="reflex-icon">🧠</div>
+                    <h2>MÉMOIRE WILLouYT</h2>
+                    <p>Mémorise les couleurs et reproduis les séquences sans te tromper !</p>
+                    <a href="#jeu-memoire" class="main-button">Jouer maintenant →</a>
+                </div>
+
+                <div class="stat-card reflex-card">
+                    <div class="reflex-icon">☄️</div>
+                    <h2>SURVIE AUX MÉTÉORITES</h2>
+                    <p>Esquive les météorites et bats le record des autres abonnés !</p>
+                    <a href="#jeu-meteorites" class="main-button">Jouer maintenant →</a>
+                </div>
+
+                <div class="stat-card reflex-card">
+                    <div class="reflex-icon">🏃</div>
+                    <h2>RUNNER WILLouYT</h2>
+                    <p>Saute par-dessus les obstacles et tente de battre le record mondial !</p>
+                    <a href="#jeu-runner" class="main-button">Jouer maintenant →</a>
+                </div>
+
+            </div>
+
+            <!-- JEU DE RÉFLEXES -->
+            <div id="jeu-reflexes" class="reflex-game">
+
+                <div class="reflex-game-header">
+                    <span class="tag">⚡ MINI-JEU OFFICIEL</span>
+                    <h2>TEST DE RÉFLEXES WILLouYT</h2>
+                    <p>Attends le signal vert et clique le plus vite possible !</p>
+                </div>
+
+                <div class="reflex-arena">
+                    <div id="reflex-status">PRÊT À TESTER TES RÉFLEXES ?</div>
+                    <button id="reflex-button" type="button">COMMENCER</button>
+                    <p id="reflex-message">Appuie sur commencer pour jouer.</p>
+                </div>
+
+                <div class="reflex-results">
+                    <div class="stat-card">
+                        <h2 id="reflex-time">---</h2>
+                        <p>Ton temps</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 id="reflex-best">---</h2>
+                        <p>Ton meilleur temps</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- JEU DE MÉMOIRE -->
+            <div id="jeu-memoire" class="reflex-game memory-game">
+
+                <div class="reflex-game-header">
+                    <span class="tag">🧠 MINI-JEU OFFICIEL</span>
+                    <h2>MÉMOIRE WILLouYT</h2>
+                    <p>Observe les lumières, mémorise la séquence et reproduis-la dans le bon ordre !</p>
+                </div>
+
+                <div class="reflex-arena">
+
+                    <div id="memory-status">PRÊT À TESTER TA MÉMOIRE ?</div>
+                    <div id="memory-score">Manche : 0</div>
+
+                    <div id="memory-board">
+                        <button class="memory-button" data-color="0" type="button" aria-label="Bouton violet"></button>
+                        <button class="memory-button" data-color="1" type="button" aria-label="Bouton bleu"></button>
+                        <button class="memory-button" data-color="2" type="button" aria-label="Bouton rose"></button>
+                        <button class="memory-button" data-color="3" type="button" aria-label="Bouton cyan"></button>
+                    </div>
+
+                    <button id="memory-start" type="button">COMMENCER</button>
+                    <p id="memory-message">Appuie sur commencer pour jouer.</p>
+
+                </div>
+
+                <div class="reflex-results">
+                    <div class="stat-card">
+                        <h2 id="memory-current">0</h2>
+                        <p>Ta manche</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 id="memory-best">0</h2>
+                        <p>Ton meilleur record</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- SURVIE AUX MÉTÉORITES -->
+            <div id="jeu-meteorites" class="reflex-game meteor-game">
+
+                <div class="reflex-game-header">
+                    <span class="tag">☄️ MINI-JEU OFFICIEL</span>
+                    <h2>SURVIE AUX MÉTÉORITES</h2>
+                    <p>Déplace ton personnage, esquive les météorites et essaye de survivre le plus longtemps possible !</p>
+                </div>
+
+                <div class="meteor-arena">
+
+                    <div class="meteor-info">
+                        <div>
+                            <span>⏱️ TEMPS</span>
+                            <strong id="meteor-time">0.0 s</strong>
+                        </div>
+                        <div>
+                            <span>🏆 RECORD</span>
+                            <strong id="meteor-best">0.0 s</strong>
+                        </div>
+                    </div>
+
+                    <canvas id="meteor-canvas" width="600" height="450"></canvas>
+
+                    <div class="meteor-controls">
+                        <p>Utilise les flèches ← → ↑ ↓ ou Z Q S D pour bouger.</p>
+                        <button id="meteor-start" type="button">JOUER</button>
+                    </div>
+
+                    <p id="meteor-message">Prêt à esquiver les météorites ?</p>
+
+                </div>
+
+                <div id="meteor-leaderboard" class="reflex-results">
+                    <h2>🏆 CLASSEMENT MONDIAL</h2>
+                    <div id="meteor-leaderboard-list">
+                        Chargement du classement...
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RUNNER WILLouYT -->
+            <div id="jeu-runner" class="reflex-game runner-game">
+
+                <div class="reflex-game-header">
+                    <span class="tag">🏃 MINI-JEU OFFICIEL</span>
+                    <h2>RUNNER WILLouYT</h2>
+                    <p>Saute par-dessus les obstacles et va le plus loin possible !</p>
+                </div>
+
+                <div class="runner-arena">
+
+                    <div class="runner-info">
+                        <div>
+                            <span>🏃 SCORE</span>
+                            <strong id="runner-time">0</strong>
+                        </div>
+
+                        <div>
+                            <span>🏆 RECORD</span>
+                            <strong id="runner-best">0</strong>
+                        </div>
+                    </div>
+
+                    <canvas id="runner-canvas" width="800" height="350"></canvas>
+
+                    <div class="runner-controls">
+                        <p>Appuie sur ESPACE ou clique sur le jeu pour sauter !</p>
+                        <button id="runner-start" type="button">COMMENCER</button>
+                    </div>
+
+                    <p id="runner-message">Prêt à courir ?</p>
+
+                </div>
+
+                <div id="runner-leaderboard" class="reflex-results">
+                    <h2>🏆 CLASSEMENT MONDIAL</h2>
+                    <div id="runner-leaderboard-list">
+                        Chargement du classement...
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="content-section" id="actualites">
+            <h2>📢 Actualités WILLouYT</h2>
+            <p>Retrouve toutes les dernières nouvelles de la chaîne !</p>
+            <div id="news-list" class="cards-container">
+                <p>Chargement des actualités...</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="classement">
+            <h2>🏆 Classement des abonnés</h2>
+            <p>Découvre les membres qui ont gagné le plus de points !</p>
+            <div id="leaderboard-list" class="cards-container">
+                <p>Chargement du classement...</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="recompenses">
+            <h2>🎁 Récompenses à débloquer</h2>
+            <p>Utilise tes points pour obtenir des surprises !</p>
+            <div id="rewards-list" class="cards-container"></div>
+        </section>
+
+    </main>
+
+    <!-- FENÊTRE CONNEXION / INSCRIPTION -->
+    <div id="auth-modal" class="auth-modal">
+        <div class="auth-box">
+
+            <button id="auth-close" class="auth-close">✕</button>
+
+            <h2 id="auth-title">Connexion</h2>
+            <p id="auth-subtitle">Content de te revoir !</p>
+
+            <form id="auth-form">
+
+                <div id="username-group" class="auth-field" hidden>
+                    <label for="auth-username">Pseudo</label>
+                    <input type="text" id="auth-username" placeholder="Ton pseudo" autocomplete="username">
+                </div>
+
+                <div class="auth-field">
+                    <label for="auth-email">Adresse e-mail</label>
+                    <input type="email" id="auth-email" placeholder="ton@email.com" autocomplete="email" required>
+                </div>
+
+                <div class="auth-field">
+                    <label for="auth-password">Mot de passe</label>
+                    <input type="password" id="auth-password" placeholder="Ton mot de passe" autocomplete="current-password" required>
+                </div>
+
+                <button type="submit" id="auth-submit" class="main-button">Se connecter</button>
+                <p id="auth-message" class="auth-message"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                <span id="auth-switch-text">Pas encore de compte ?</span>
+                <button type="button" id="auth-switch-button">Créer un compte</button>
+            </p>
+
+        </div>
+    </div>
+
+    <!-- FENÊTRE DE PHOTO DE PROFIL -->
+    <div id="avatar-modal" class="auth-modal">
+        <div class="auth-box avatar-box">
+
+            <button type="button" id="avatar-close" class="auth-close">✕</button>
+
+            <h2>📸 Ma photo de profil</h2>
+            <p>Choisis une image et ajuste-la comme tu le souhaites !</p>
+
+            <div class="avatar-preview-container">
+                <div class="avatar-preview">
+                    <img id="avatar-preview-image" src="" alt="Aperçu de ta photo">
+                    <span id="avatar-placeholder">👤</span>
+                </div>
+            </div>
+
+            <label for="avatar-file" class="main-button avatar-file-button">Choisir une photo</label>
+            <input type="file" id="avatar-file" accept="image/png,image/jpeg,image/webp" hidden>
+
+            <div id="avatar-editor" hidden>
+                <label for="avatar-zoom">Zoomer sur la photo</label>
+                <input type="range" id="avatar-zoom" min="1" max="3" step="0.05" value="1">
+
+                <label for="avatar-horizontal">Déplacer horizontalement</label>
+                <input type="range" id="avatar-horizontal" min="-100" max="100" value="0">
+
+                <label for="avatar-vertical">Déplacer verticalement</label>
+                <input type="range" id="avatar-vertical" min="-100" max="100" value="0">
+
+                <button type="button" id="avatar-save" class="main-button">Enregistrer ma photo</button>
+            </div>
+
+            <p id="avatar-message" class="auth-message"></p>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2026 WILLouYT - Portail officiel des abonnés
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script type="module" src="script.js"></script>
+    <script type="module" src="avatar.js"></script>
+    <script type="module" src="reflex.js"></script>
+    <script type="module" src="memory.js"></script>
+    <script type="module" src="meteor.js"></script>
+    <script type="module" src="runner.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
